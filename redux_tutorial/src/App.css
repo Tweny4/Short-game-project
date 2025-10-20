@@ -1,0 +1,35 @@
+.App {
+  text-align: center;
+}
+
+.Header {
+  background: linear-gradient(to right, #1a0f08, #26130b); /* dark mahogany / charred look */
+  color: #e0d8c3; /* soft parchment text */
+  font-family: 'Cinzel', serif; /* classic RPG font */
+  padding: 10px;
+  text-align: center;
+  border-bottom: 3px solid #5c3d1e; /* dark bronze separator */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.7); /* deeper shadow */
+  letter-spacing: 1.2px;
+}
+
+.Header h4 {
+  position: absolute;
+  text-align: left;
+}
+
+.Body {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+ 
+}
+
+.App-link {
+  color: #61dafb;
+}
